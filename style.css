@@ -1,0 +1,39 @@
+  body{margin:0;padding:0;}
+    .a1{height:330%;width:100%;color:rgb(212, 205, 205);
+        background-color:rgb(192, 186, 186);position:absolute;}
+
+    .a2{position:absolute;top:5%;left:15%;width:70%;height:320%;
+        background-color:aliceblue;box-shadow:3px 2px 18px rgb(123, 121, 121)inset;
+         }
+
+    .a3{position:absolute;top:6%;left:43%;} 
+    
+    .a4{position:absolute;top:40%;left:17%;color:black;font-family:vardana;
+        font-size:35px}
+
+    .a5{position:absolute;top:56%;left:25%;color:gray;font-size:15px;font-family:vardana;} 
+    
+    #a6{position:absolute;top:70%;left:25%;color:black;font-size:16px;
+        font-family:vardana;border:1px solid rgb(63, 61, 61);border-radius:18px;
+        padding:15px;}
+
+    .a7{position:absolute;top:141%;left:15.5%;background-color:rgb(80, 75, 75);
+        padding:15px;width:67%;height:17px;}    
+    
+    .a8{position:absolute;top:143%;left:47%;color:rgb(247, 235, 235);
+        font-size:15px;font-family:vardana;} 
+
+     .a9{position:absolute;top:149%;left:15.5%;width:100%;} 
+     
+     .a10{position:absolute;top:222%;left:45%;color:black;font-size:15px;
+        font-family:vardana;} 
+
+     .a11{color:black;font-size:15px;position :absolute;top:225%;left:24%;}
+    
+     .a12{position:absolute;top:234%;left:15.5%;} 
+     .a13{position:absolute;top:308%;left:45%;color:black;font-size:15px;
+        font-family:vardana;}
+        
+     .a14{color:black;font-size:15px;position :absolute;top:312%;left:24%;}
+   
+  
